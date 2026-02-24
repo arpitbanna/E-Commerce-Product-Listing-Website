@@ -1,0 +1,135 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ========== BODY ========== */
+body {
+    background: #f4f6f9;
+    padding: 30px;
+}
+
+/* ========== HEADER ========== */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #111;
+    letter-spacing: 1px;
+}
+
+/* ========== CONTAINER ========== */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ========== SEARCH BAR ========== */
+#search {
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 35px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+#search:focus {
+    border-color: #111;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ========== PRODUCT GRID ========== */
+#box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* ========== CARD ========== */
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* IMAGE */
+.img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.card:hover .img {
+    transform: scale(1.05);
+}
+
+/* TITLE */
+.title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #222;
+    height: 48px;
+    overflow: hidden;
+}
+
+/* PRICE + RATING */
+.card p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #27ae60;
+    font-size: 16px;
+}
+
+.rating {
+    color: #f39c12;
+    font-weight: 500;
+}
+
+/* DESCRIPTION */
+.description {
+    font-size: 13px;
+    color: #666;
+    margin-top: 8px;
+    height: 50px;
+    overflow: hidden;
+}
+
+/* BUTTON */
+.card button {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #111;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #333;
+}
